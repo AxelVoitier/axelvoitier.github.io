@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en" data-layout="$layout" data-filters="$filters">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title · $site_title</title><meta name="description" content="$intro">
+<script src="assets/preferences.js"></script><link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css"><script defer src="assets/projects.js"></script></head>
+<body><a class="skip" href="#projects">Skip to projects</a>
+<header><div class="wrap bar"><a href="./" class="signature"><b aria-hidden="true">$monogram</b> $site_title</a>
+<nav aria-label="Site"><a class="icon-link" href="https://github.com/AxelVoitier">$fork<span>GitHub</span></a><button type="button" id="theme" title="Switch to dark mode"><span aria-hidden="true">◐</span><span id="mode-label">Dark mode</span></button></nav></div></header>
+<main class="wrap"><section class="hero"><div><h1>$title</h1><p>$intro</p></div>$art</section>
+<section id="projects" aria-label="Projects"><div class="section-title">Project directory <span id="count" aria-live="polite">($count)</span></div>$tools<div class="entries">$entries</div>$empty</section>
+<p class="sr" id="announce" role="status"></p></main>
+</body></html>

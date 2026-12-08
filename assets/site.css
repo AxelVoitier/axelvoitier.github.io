@@ -1,0 +1,90 @@
+*{box-sizing:border-box}
+html{background:var(--surface);color:var(--ink);font:100%/1.5 var(--font-sans)}
+html[data-theme=dark]{color-scheme:dark}
+body{margin:0}.wrap{width:min(72rem,90%);margin:auto}
+a{color:var(--brand);text-underline-offset:.2em}a:hover{text-decoration:underline;color:var(--brand-strong)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--surface-raised);padding:.5rem}.skip:focus{top:0;z-index:3}
+header{border-bottom:1px solid var(--line)}.bar,nav,.signature,button{display:flex;align-items:center}
+.bar{min-height:4.5rem;justify-content:space-between}.signature{gap:.7rem;font-weight:650;color:var(--ink);text-decoration:none}
+.signature b{display:grid;place-items:center;background:var(--ink);color:var(--surface);border-radius:5px;width:2.1rem;height:2.1rem;font:italic 700 1.4rem Georgia;letter-spacing:-.13em;padding-right:.15em}
+nav{gap:1.6rem}nav a{color:var(--ink-muted);font-size:.875rem}
+button{color:var(--ink);background:none;border:1px solid var(--line-strong);border-radius:6px;gap:.45rem;padding:.38rem .7rem;cursor:pointer;font:inherit;font-size:.875rem}button span:first-child{font-size:1.1rem}[data-theme=dark] #theme{background:var(--surface-raised)}
+.hero{padding:clamp(2rem,4vw,3rem) 0 1.5rem}
+.hero h1{font-size:clamp(2rem,4vw,2.75rem);font-weight:600;line-height:1.05;letter-spacing:-.04em;margin:0}
+.hero p{color:var(--ink-muted);font-size:1.1rem;max-width:42rem;margin:1rem 0 0}
+.section-title,.kind{font-family:var(--font-mono)}.section-title{border-bottom:1px solid var(--line-strong);padding:1rem 0 .75rem;font-size:.88rem}.section-title span,.kind{color:var(--ink-subtle)}
+.entries article{display:grid;grid-template-columns:3rem 1fr var(--links-col);align-items:center;gap:1.65rem;padding:1.6rem .25rem;border-bottom:1px solid var(--line)}
+.kind{font-size:.8rem}h2{font-size:1.55rem;font-weight:600;line-height:1.2;letter-spacing:-.035em;margin:.2rem 0 .4rem}h2 a{color:inherit;text-decoration:none}
+.copy p{margin:0;color:var(--ink-muted);max-width:43rem}.links{display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:.3rem;font-size:.9rem}.links a:nth-of-type(2){color:var(--ink-subtle)}
+[data-layout=index] .hero{padding:2.2rem 0 1rem}[data-layout=index] .hero h1{font-size:2.7rem}[data-layout=index] article{padding:.95rem 0}
+[data-layout=shelf] .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin:1.25rem 0}
+[data-layout=shelf] article{border:1px solid var(--line);border-radius:10px;padding:1.5rem;align-items:start;grid-template-columns:3rem 1fr}
+[data-layout=shelf] .links{grid-column:2;display:flex;gap:1rem;flex-wrap:wrap}
+@media(max-width:680px){.entries article{grid-template-columns:2.5rem 1fr;gap:.75rem 1rem}.entries img{width:2.5rem;height:auto}.links{grid-column:2;display:flex;gap:1rem}.hero p{font-size:1rem}[data-layout=shelf] .entries{grid-template-columns:1fr}nav{gap:.85rem}.links{flex-wrap:wrap}.search{flex-basis:100%;margin-left:0}}
+
+a.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  text-decoration: none;
+}
+.icon-link > svg { width: 1em; height: 1em; flex: none; }
+.icon-link > span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+.icon-link:hover > span { text-decoration-color: currentColor; }
+
+main { padding-bottom: 2rem; }
+
+/* Install command: a short one-line code block with a copy button */
+.links{min-width:0}
+.install{justify-self:stretch;flex:1 1 100%;display:flex;align-items:center;min-width:0;background:var(--code-bg);box-shadow:inset 0 0 0 1px var(--line);border-radius:6px}
+.install code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:.3rem .2rem .3rem .65rem;font:400 .8125rem/1.4 var(--font-mono);color:var(--code-ink)}
+.copy-cmd{align-self:stretch;border:0;border-radius:0 6px 6px 0;padding:.3rem .55rem;color:var(--ink-muted)}
+.copy-cmd:hover{background:var(--surface-hover);color:var(--ink)}
+.copy-cmd svg:last-child,.copy-cmd[data-copied] svg:first-child{display:none}.copy-cmd[data-copied] svg:last-child{display:block;color:var(--accent)}
+
+/* Filters and search, above the list. Shown only when JavaScript runs. */
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.tools[hidden],.copy-cmd[hidden],.empty[hidden],.entries article[hidden]{display:none}
+.filter{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter button:hover{background:var(--surface-hover)}
+.filter button[aria-pressed=true]{background:var(--brand-tint);border-color:var(--brand);color:var(--brand)}
+.search{position:relative;flex:0 0 var(--links-col);margin-left:auto}
+.search svg{position:absolute;left:.7rem;top:50%;width:1rem;height:1rem;transform:translateY(-50%);color:var(--ink-subtle);pointer-events:none}
+.search input{width:100%;font:inherit;font-size:.875rem;color:var(--ink);background:var(--surface-raised);border:0;border-radius:6px;box-shadow:inset 0 0 0 1px var(--line-strong);padding:.45rem .7rem .45rem 2.2rem}
+.search input::placeholder{color:var(--ink-subtle)}
+.empty{margin:1.6rem .25rem;color:var(--ink-muted)}.empty button{display:inline-flex;margin-left:.5rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+[data-cat="0"]{--dot:var(--dtx-tutorial)}[data-cat="1"]{--dot:var(--dtx-howto)}[data-cat="2"]{--dot:var(--dtx-reference)}[data-cat="3"]{--dot:var(--dtx-explanation)}
+.filter button::before,.kind::before{display:none}
+[data-filters=dots] .filter button::before{content:"";display:block;flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--dot)}
+[data-filters=dots] .filter button{gap:.5rem;padding:.3rem .15rem;border-color:transparent;border-radius:0;border-bottom:2px solid transparent}
+[data-filters=dots] .filter button:hover{background:none;color:var(--brand-strong)}
+[data-filters=dots] .filter button[aria-pressed=true]{background:none;color:var(--ink);border-bottom-color:var(--dot)}
+[data-filters=dots] .kind::before{content:"";display:inline-block;width:.5rem;height:.5rem;margin-right:.45rem;border-radius:50%;background:var(--dot)}
+
+:root{--links-col:14rem}
+
+/* Artwork beside the title: strokes use currentColor, set to the brand colour */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2rem}
+.art{width:min(24rem,36vw);height:auto;color:var(--brand)}
+.art path{fill:none;stroke:currentColor;stroke-width:1.5px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.art .mass{fill:var(--surface);stroke:none}
+@media(max-width:760px){.art{display:none}}
+
+/* With an install command, line up the right column with the lines of the text: category, name, description.
+   Without one, the links stay centred in the entry. Not used in the shelf layout or on narrow screens. */
+@media(min-width:681px){
+:root[data-layout=atlas] .search{margin-right:.25rem}
+:root:not([data-layout=shelf]) .has-cmd{align-items:start;grid-template-rows:repeat(3,auto);row-gap:0}
+:root:not([data-layout=shelf]) .has-cmd img{grid-area:1/1/4/2;align-self:center}
+:root:not([data-layout=shelf]) .has-cmd .copy{grid-area:1/2/4/3}
+:root:not([data-layout=shelf]) .has-cmd .links{grid-area:1/3/4/4}
+:root:not([data-layout=shelf]) .has-cmd :is(.copy,.links){display:grid;grid-template-rows:subgrid;row-gap:0}
+:root:not([data-layout=shelf]) .has-cmd :is(.copy,.links)>*{align-self:baseline}
+}

@@ -1,0 +1,200 @@
+/* Tarn — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #eae5df; /* Page background, header, tabs bar and sidebars (Zensical's modern layout keeps them on one ground). In light, the warm grey of sunlit clouds over a tarn (never white, never blue); in dark, a starlit indigo night: the deep blue of a mountain sky full of stars, never black. */
+  --surface-sunken: #dfdad3; /* Code blocks, table header rows, footer. One step away from `surface`. */
+  --surface-raised: #f7f5f1; /* Search results panel, tooltips, annotation popovers. Pair with `shadow-overlay`. */
+  --surface-hover: #ddd8d1; /* Hover background for navigation rows, table rows and icon buttons. */
+  --line: #ccc6bf; /* Hairline dividers: header and tabs bottom edge, table cell borders, admonition outline. Decorative only, never the sole boundary of a control. */
+  --line-strong: #7a736b; /* Borders that carry meaning: search field, secondary button, checkbox. At least 3:1 on `surface` and `surface-sunken`. */
+  --ink: #17202c; /* Body text and headings on `surface`, `surface-sunken`, `surface-raised` and every `*-tint`. In dark, a cool starlight white, just short of pure white: about 14:1 on `surface`. */
+  --ink-muted: #3e4a5a; /* Secondary text: navigation items, tabs, table of contents, captions, admonition body. On every surface and tint. */
+  --ink-subtle: #4f5b6b; /* Metadata and secondary sections: breadcrumbs, dates, line numbers, placeholder text, the About/Contributing tabs. On `surface` and `surface-sunken`. */
+  --brand: #1a54b0; /* Links, active navigation item, primary button fill, How-to guide marker. Text on `surface`, `surface-sunken` and `brand-tint`. */
+  --brand-strong: #13448c; /* Hovered and pressed links and buttons. Text on `surface` and `brand-tint`. */
+  --brand-tint: #d2e1f7; /* Active navigation row, text selection, info admonition fill. */
+  --on-brand: #ffffff; /* Text and icons on a `brand` or `brand-strong` fill (primary button). */
+  --accent: #256a3f; /* Nature green: Tutorial marker, tip and success admonitions. Text on `surface`, `surface-sunken` and `accent-tint`. Never for links. */
+  --accent-tint: #cee7d4; /* Fill of tip and success admonitions and the Tutorial badge. */
+  --focus-ring: var(--brand); /* Keyboard focus outline: 2px solid, 2px offset. At least 3:1 on every surface. */
+  --dtx-tutorial: var(--accent); /* Diátaxis Tutorial marker (learning): badge text, tab dot and active-tab underline. Text on `dtx-tutorial-tint`. */
+  --dtx-tutorial-tint: var(--accent-tint); /* Tutorial badge fill. */
+  --dtx-howto: var(--brand); /* Diátaxis How-to guide marker (tasks): badge text, tab dot and active-tab underline. Text on `dtx-howto-tint`. */
+  --dtx-howto-tint: var(--brand-tint); /* How-to badge fill. */
+  --dtx-reference: #435163; /* Diátaxis Reference marker (information), deliberately neutral slate: badge text, tab dot and active-tab underline. Text on `dtx-reference-tint` and `surface`. */
+  --dtx-reference-tint: #d7dde4; /* Reference badge fill. */
+  --dtx-explanation: #7e5107; /* Diátaxis Explanation marker (understanding), ochre: badge text, tab dot and active-tab underline. Text on `dtx-explanation-tint` and `surface`. */
+  --dtx-explanation-tint: #f1dfc0; /* Explanation badge fill. */
+  --info: var(--brand); /* note, info, abstract admonitions: icon and title. Text on `info-tint`. */
+  --info-tint: var(--brand-tint); /* Fill of note, info, abstract admonitions. */
+  --success: var(--accent); /* tip, success admonitions: icon and title. Text on `success-tint`. */
+  --success-tint: var(--accent-tint); /* Fill of tip, success admonitions. */
+  --warning: #7c4f00; /* warning, question admonitions: icon and title. Text on `warning-tint` and `surface`. */
+  --warning-tint: #f4e1ba; /* Fill of warning, question admonitions. */
+  --danger: #a42929; /* danger, failure, bug admonitions: icon and title. Text on `danger-tint` and `surface`. Always paired with an icon and a title word. */
+  --danger-tint: #f6d7d5; /* Fill of danger, failure, bug admonitions. */
+  --neutral: var(--ink-muted); /* example, quote admonitions and blockquote rule. */
+  --neutral-tint: var(--surface-sunken); /* Fill of example and quote admonitions. */
+  --logo-tile: #2563c8; /* Product logo tile fill, identical in both themes: 5.7:1 behind a white glyph, at least 3:1 against `surface` and `surface-sunken` in both themes. Write this literal value into each product's logo.svg. */
+  --logo-glyph: #ffffff; /* Product logo glyph on `logo-tile`, identical in both themes. */
+  --mark: #fbeaa8; /* Highlighted text (==mark==) background; text stays `ink`. */
+  --code-bg: var(--surface-sunken); /* Code block background. */
+  --code-ink: var(--ink); /* Plain code text, identifiers, punctuation. On `code-bg`. */
+  --code-inline-bg: #d9d3cc; /* Inline code background (class names, options, values inside a sentence). Darker than `code-bg` so it stands out on `surface`. */
+  --code-inline-ink: #642b87; /* Inline code text: a plum (light) or muted lavender-silver (dark) that no other text uses, so code names stand out from prose and from blue links without shouting. On `code-inline-bg` and every admonition tint. Inside a link, inline code takes the link colour. */
+  --code-keyword: #1b4e9f; /* Keywords (def, return, import). On `code-bg` and `code-hl`. */
+  --code-string: #23633b; /* Strings and docstrings. On `code-bg` and `code-hl`. */
+  --code-number: #88460c; /* Numbers, constants, booleans. On `code-bg` and `code-hl`. */
+  --code-function: #663893; /* Function and class names. On `code-bg` and `code-hl`. */
+  --code-comment: #4f5b6a; /* Comments, set italic. On `code-bg` and `code-hl`. */
+  --code-operator: var(--ink-muted); /* Operators. On `code-bg`. */
+  --code-hl: #ccd9ec; /* Highlighted line background (hl_lines), with a 2px `brand` bar on its left edge. */
+  --shadow-overlay: 0 8px 24px rgba(23, 32, 44, 0.12), 0 1px 3px rgba(23, 32, 44, 0.08); /* The only shadow: floating layers (search results, tooltips, annotation popovers). Everything on the page itself is flat, separated by `line`. */
+}
+[data-theme="dark"] {
+  --surface: #141a36;
+  --surface-sunken: #0b1028;
+  --surface-raised: #202847;
+  --surface-hover: #1e2543;
+  --line: #2c344f;
+  --line-strong: #777f9b;
+  --ink: #e7e9ee;
+  --ink-muted: #bfc2d0;
+  --ink-subtle: #979aad;
+  --brand: #8fb4f8;
+  --brand-strong: #b3cfff;
+  --brand-tint: #1a2c53;
+  --on-brand: #0b1023;
+  --accent: #6ecf9a;
+  --accent-tint: #0f3023;
+  --focus-ring: var(--brand);
+  --dtx-tutorial: var(--accent);
+  --dtx-tutorial-tint: var(--accent-tint);
+  --dtx-howto: var(--brand);
+  --dtx-howto-tint: var(--brand-tint);
+  --dtx-reference: #b0b7cb;
+  --dtx-reference-tint: #262b3b;
+  --dtx-explanation: #ebb16c;
+  --dtx-explanation-tint: #392310;
+  --info: var(--brand);
+  --info-tint: var(--brand-tint);
+  --success: var(--accent);
+  --success-tint: var(--accent-tint);
+  --warning: #f0ba59;
+  --warning-tint: #372508;
+  --danger: #f58b88;
+  --danger-tint: #401c20;
+  --neutral: var(--ink-muted);
+  --neutral-tint: var(--surface-sunken);
+  --logo-tile: #2563c8;
+  --logo-glyph: #ffffff;
+  --mark: #604914;
+  --code-bg: var(--surface-sunken);
+  --code-ink: var(--ink);
+  --code-inline-bg: #2c2f42;
+  --code-inline-ink: #d0cdea;
+  --code-keyword: #8eb8fe;
+  --code-string: #81d39f;
+  --code-number: #efaf6f;
+  --code-function: #cbafed;
+  --code-comment: #8c91a8;
+  --code-operator: var(--ink-muted);
+  --code-hl: #122246;
+  --shadow-overlay: 0 8px 24px rgba(4, 6, 20, 0.55), 0 0 0 1px #2c344f;
+}
+:root {
+  --space-1: 4px; /* Icon-to-label gap, inline code padding. */
+  --space-2: 8px; /* Navigation row vertical padding, badge padding, tab gap. */
+  --space-3: 12px; /* Admonition title padding, table cell vertical padding. */
+  --space-4: 16px; /* Code block padding, admonition body padding, paragraph spacing. */
+  --space-6: 24px; /* Gap between content blocks (code, admonition, table) and the text around them. */
+  --space-8: 32px; /* Space above h2 headings; sidebar gutters. */
+  --space-12: 48px; /* Space above the page footer and between major page regions. */
+  --radius-sm: 4px; /* Inline code, kbd, badges, checkboxes. */
+  --radius-md: 6px; /* Code blocks, admonitions, buttons, search field, tabs container. */
+  --radius-lg: 10px; /* Search results panel, logo tile (at 24px), cards on landing pages. */
+  --measure: 42rem; /* Maximum width of running text (about 75 characters). Code blocks and tables may use the full content column. */
+  --rule-width: 1px; /* Every hairline: header edge, table borders, admonition outline. */
+  --focus-width: 2px; /* Focus ring thickness and offset. */
+  --font-sans: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --text-display: 700 34px/40px var(--font-sans); /* Page title (h1). One per page. */
+  --text-heading-1: 600 25px/32px var(--font-sans); /* Section heading (h2). Gets a `line` hairline above it on long pages. */
+  --text-heading-2: 600 20px/28px var(--font-sans); /* Subsection (h3). */
+  --text-heading-3: 700 17px/26px var(--font-sans); /* Minor heading (h4). Deeper levels are a sign the page should be split. */
+  --text-body: 400 16px/27px var(--font-sans); /* All running text, lists, table cells. `ink` on `surface`. */
+  --text-body-strong: 600 16px/27px var(--font-sans); /* Inline emphasis (**bold**), admonition titles. */
+  --text-ui: 500 14px/20px var(--font-sans); /* Navigation, table of contents, tabs, buttons, search. */
+  --text-small: 400 13px/19px var(--font-sans); /* Footer, captions, metadata. `ink-subtle` or `ink-muted`. */
+  --text-label: 700 11.5px/16px var(--font-sans); /* Uppercase labels only: Diátaxis badge, navigation section headers. */
+  --text-code: 400 14px/22px var(--font-mono); /* Code blocks. Inline code uses 0.875em of the surrounding text. */
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 34px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.heading-1 {
+  font-family: var(--font-sans);
+  font-size: 25px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.heading-2 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.heading-3 {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 26px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-strong {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.ui {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.code {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}

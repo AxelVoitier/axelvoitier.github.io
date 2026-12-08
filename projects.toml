@@ -1,0 +1,34 @@
+# The order here is the reading order. Layouts: atlas, index, shelf.
+# Optional per project: install = "any command" adds a copyable command to its links.
+layout = "atlas"
+# Filter style: buttons or dots. Filters are built from the "kind" of each project.
+filters = "buttons"
+site_title = "Axel Voitier"
+title = "Project atlas"
+intro = "I build Python libraries, release tools and documentation themes."
+
+[[projects]]
+name = "Lookups"
+kind = "Python library"
+description = "Find available Python objects by type, and follow changes as objects enter or leave a lookup."
+logo = "assets/lookups.svg"
+url = "https://axelvoitier.github.io/lookups/"
+source = "https://github.com/AxelVoitier/lookups"
+install = "pip install lookups"
+
+[[projects]]
+name = "Secure Release Kit"
+kind = "Release tooling"
+description = "A reusable release workflow for building, signing and publishing pure-Python packages."
+logo = "assets/release.svg"
+url = "https://axelvoitier.github.io/secure-release-kit/"
+source = "https://github.com/AxelVoitier/secure-release-kit"
+
+[[projects]]
+name = "Tarn"
+kind = "Documentation theme"
+description = "A quiet theme for Zensical, with light and dark palettes and navigation built around Diátaxis."
+logo = "assets/tarn.svg"
+url = "https://axelvoitier.github.io/zensical-tarn/"
+source = "https://github.com/AxelVoitier/zensical-tarn"
+install = "pip install zensical-tarn"
