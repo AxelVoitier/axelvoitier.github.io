@@ -4,8 +4,8 @@ layout = "atlas"
 # Filter style: buttons or dots. Filters are built from the "kind" of each project.
 filters = "buttons"
 site_title = "Axel Voitier"
-title = "Project atlas"
-intro = "I build Python libraries, release tools and documentation themes."
+title = "Personal projects"
+intro = ""
 
 [[projects]]
 name = "Lookups"
