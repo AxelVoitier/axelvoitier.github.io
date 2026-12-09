@@ -7,7 +7,7 @@ a{color:var(--brand);text-underline-offset:.2em}a:hover{text-decoration:underlin
 .skip{position:absolute;left:1rem;top:-5rem;background:var(--surface-raised);padding:.5rem}.skip:focus{top:0;z-index:3}
 header{border-bottom:1px solid var(--line)}.bar,nav,.signature,button{display:flex;align-items:center}
 .bar{min-height:4.5rem;justify-content:space-between}.signature{gap:.7rem;font-weight:650;color:var(--ink);text-decoration:none}
-.signature b{display:grid;place-items:center;background:var(--ink);color:var(--surface);border-radius:5px;width:2.1rem;height:2.1rem;font:italic 700 1.4rem Georgia;letter-spacing:-.13em;padding-right:.15em}
+.signature b{display:grid;place-items:center;background:var(--brand-strong);color:var(--surface);border-radius:5px;width:2.1rem;height:2.1rem;font:italic 700 1.4rem Georgia;letter-spacing:-.13em;padding-right:.15em}
 nav{gap:1.6rem}nav a{color:var(--ink-muted);font-size:.875rem}
 button{color:var(--ink);background:none;border:1px solid var(--line-strong);border-radius:6px;gap:.45rem;padding:.38rem .7rem;cursor:pointer;font:inherit;font-size:.875rem}button span:first-child{font-size:1.1rem}[data-theme=dark] #theme{background:var(--surface-raised)}
 .hero{padding:clamp(2rem,4vw,3rem) 0 1.5rem}
