@@ -80,6 +80,9 @@ main { padding-bottom: 2rem; }
 /* With an install command, line up the right column with the lines of the text: category, name, description.
    Without one, the links stay centred in the entry. Not used in the shelf layout or on narrow screens. */
 @media(min-width:681px){
+.search{flex-basis:calc(var(--links-col) + 2rem)}
+/* The wider search keeps its right edge; inset column content by 1rem on both sides. */
+:root:not([data-layout=shelf]) .links{margin-left:-1rem;padding-right:1rem}
 :root[data-layout=atlas] .search{margin-right:.25rem}
 :root:not([data-layout=shelf]) .has-cmd{align-items:start;grid-template-rows:repeat(3,auto);row-gap:0}
 :root:not([data-layout=shelf]) .has-cmd img{grid-area:1/1/4/2;align-self:center}
